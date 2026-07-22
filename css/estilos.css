@@ -1,0 +1,302 @@
+/* =========================
+   CONFIGURACIÓN GENERAL
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #222222;
+}
+
+
+/* =========================
+   BARRA DE NAVEGACIÓN
+   ========================= */
+
+.barra-navegacion {
+    background-color: #1f3f95;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.barra-navegacion a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 16px 28px;
+    font-size: 16px;
+}
+
+.barra-navegacion a:hover {
+    background-color: #16306f;
+}
+
+
+/* =========================
+   CONTENEDOR PRINCIPAL
+   ========================= */
+
+.contenedor-principal {
+    width: 84%;
+    max-width: 1200px;
+    margin: 25px auto;
+}
+
+
+/* =========================
+   PÁGINA INICIO
+   ========================= */
+
+.contenido-inicio {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.columna-inicio {
+    background-color: #f2f2f2;
+    padding: 22px;
+    min-height: 310px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.columna-inicio h1 {
+    margin-bottom: 18px;
+    font-size: 24px;
+}
+
+.columna-inicio h2 {
+    margin-bottom: 14px;
+    font-size: 20px;
+}
+
+.columna-inicio p {
+    line-height: 1.5;
+    font-size: 15px;
+}
+
+
+/* =========================
+   LOGOTIPO
+   ========================= */
+
+.logo-villa {
+    width: 130px;
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 12px;
+}
+
+.subtitulo-logo {
+    font-size: 14px;
+}
+
+
+/* =========================
+   IMAGEN DE LA TIENDA
+   ========================= */
+
+.imagen-tienda {
+    width: 100%;
+    max-width: 320px;
+    height: 220px;
+    object-fit: cover;
+}
+
+
+/* =========================
+   PÁGINA MÁS VENDIDOS
+   ========================= */
+
+.productos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.tarjeta-producto {
+    background-color: #f2f2f2;
+    border: 1px solid #d6d6d6;
+    border-radius: 8px;
+    padding: 18px;
+    min-height: 235px;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.tarjeta-producto h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.icono-producto {
+    font-size: 52px;
+    margin: 7px 0 10px 0;
+}
+
+.precio {
+    font-weight: bold;
+    color: #1f3f95;
+    font-size: 15px;
+    margin-bottom: 9px;
+}
+
+.tarjeta-producto p {
+    line-height: 1.4;
+    font-size: 14px;
+}
+
+
+/* =========================
+   PIE DE PÁGINA
+   ========================= */
+
+.pie-pagina {
+    background-color: #1f3f95;
+    color: #ffffff;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+
+    padding: 18px 8%;
+    margin-top: 25px;
+}
+
+.footer-columna {
+    text-align: center;
+}
+
+.footer-columna h3 {
+    margin-bottom: 8px;
+    font-size: 18px;
+}
+
+.footer-columna p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+
+/* =========================
+   REDES SOCIALES
+   ========================= */
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.red-social {
+    width: 35px;
+    height: 35px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background-color: #ffffff;
+    border-radius: 50%;
+
+    color: #1f3f95;
+    text-decoration: none;
+
+    font-size: 20px;
+    font-weight: bold;
+
+    transition: transform 0.2s;
+}
+
+.red-social:hover {
+    transform: scale(1.12);
+}
+
+.red-social svg {
+    width: 20px;
+    height: 20px;
+    fill: #1f3f95;
+}
+
+
+/* =========================
+   TAMAÑO MEDIANO
+   TABLET
+   ========================= */
+
+@media screen and (max-width: 800px) {
+
+    .contenedor-principal {
+        width: 90%;
+    }
+
+    .contenido-inicio {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pie-pagina {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* =========================
+   TAMAÑO PEQUEÑO
+   CELULAR
+   ========================= */
+
+@media screen and (max-width: 560px) {
+
+    .barra-navegacion {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .barra-navegacion a {
+        width: 100%;
+        text-align: center;
+        padding: 11px;
+    }
+
+    .contenido-inicio {
+        grid-template-columns: 1fr;
+    }
+
+    .productos {
+        grid-template-columns: 1fr;
+    }
+
+    .pie-pagina {
+        grid-template-columns: 1fr;
+    }
+
+    .contenedor-principal {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+}
